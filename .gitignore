@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+data/reads/*
+data/reference/*
+
+results/alignment/*
+results/qc/*
+
+!data/reads/.gitkeep
+!data/reference/.gitkeep
+!results/alignment/.gitkeep
+!results/qc/.gitkeep
+!results/variants/variants.vcf
+!results/variants/variant_summary.txt
+!results/variants/.gitkeep

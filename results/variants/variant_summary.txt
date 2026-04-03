@@ -1,0 +1,5 @@
+Variant Summary
+-------------------
+Total variants: 2354
+SNPs: 2281
+INDELs: 73
